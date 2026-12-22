@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using the metadata below."
+title: "Paměť politiky — Czech Political Record, Promises and Fact-Checks"
+version: "2026-12-22"
+date-released: "2026-12-22"
+url: "https://pametpolitiky.cz"
+license: CC-BY-4.0
+authors:
+  - name: "Pavel Černý"

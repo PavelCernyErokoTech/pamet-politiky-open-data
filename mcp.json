@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "pamet-politiky": {
+      "url": "https://pametpolitiky.cz/api/mcp",
+      "transport": "streamable-http",
+      "description": "Public read-only MCP server for Czech parliamentary statements, roll-call votes, promises, bills, and contradictions (CC BY 4.0)."
+    }
+  }
+}

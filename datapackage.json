@@ -1,0 +1,46 @@
+{
+  "name": "pamet-politiky-open-dataset",
+  "title": "Paměť politiky — Otevřený archiv české politiky",
+  "homepage": "https://pametpolitiky.cz",
+  "version": "2026-12-22",
+  "created": "2026-12-22T20:43:10.198Z",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "resources": [
+    {
+      "name": "politicians",
+      "path": "politicians.jsonl",
+      "format": "ndjson",
+      "rows": 414
+    },
+    {
+      "name": "contradictions",
+      "path": "contradictions.jsonl",
+      "format": "ndjson",
+      "rows": 53
+    },
+    {
+      "name": "promises",
+      "path": "promises.jsonl",
+      "format": "ndjson",
+      "rows": 152
+    },
+    {
+      "name": "bills",
+      "path": "bills.jsonl",
+      "format": "ndjson",
+      "rows": 730
+    },
+    {
+      "name": "media_factchecks",
+      "path": "media_factchecks.jsonl",
+      "format": "ndjson",
+      "rows": 142
+    }
+  ]
+}
