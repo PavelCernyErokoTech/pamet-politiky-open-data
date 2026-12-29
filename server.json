@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "cz.pametpolitiky/mcp",
+  "title": "Paměť politiky — Czech Parliamentary Record",
+  "description": "Czech parliamentary record MCP: statements, votes, bills, promises & fact-checks (CC BY 4.0).",
+  "version": "1.0.0",
+  "websiteUrl": "https://pametpolitiky.cz/otevrena-data",
+  "repository": {
+    "url": "https://github.com/PavelCernyErokoTech/pamet-politiky-open-data",
+    "source": "github",
+    "id": "1507721901"
+  },
+  "icons": [
+    {
+      "src": "https://pametpolitiky.cz/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pametpolitiky.cz/api/mcp"
+    }
+  ]
+}
