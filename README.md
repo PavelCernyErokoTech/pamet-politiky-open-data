@@ -9,6 +9,30 @@ tags:
 - claims
 - open-government
 pretty_name: Paměť politiky — Czech Parliamentary Record & Fact-Checks
+size_categories:
+- 1K<n<10K
+configs:
+- config_name: politicians
+  default: true
+  data_files:
+  - split: train
+    path: politicians.jsonl
+- config_name: contradictions
+  data_files:
+  - split: train
+    path: contradictions.jsonl
+- config_name: promises
+  data_files:
+  - split: train
+    path: promises.jsonl
+- config_name: bills
+  data_files:
+  - split: train
+    path: bills.jsonl
+- config_name: media_factchecks
+  data_files:
+  - split: train
+    path: media_factchecks.jsonl
 ---
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25758350.svg)](https://doi.org/10.5281/zenodo.25758350)
@@ -18,6 +42,8 @@ pretty_name: Paměť politiky — Czech Parliamentary Record & Fact-Checks
 Independent, non-partisan Czech public record archive linking politicians' statements, parliamentary roll-call votes (psp.cz), bills, promises, and TV/radio fact-checks directly to primary official sources.
 
 - **Website:** https://pametpolitiky.cz
+- **Hugging Face Dataset:** https://huggingface.co/datasets/pametpolitiky/czech-parliament-record
+- **GitHub Mirror:** https://github.com/PavelCernyErokoTech/pamet-politiky-open-data
 - **Open Data & MCP API:** https://pametpolitiky.cz/otevrena-data
 - **OpenAPI 3.1:** https://pametpolitiky.cz/openapi.json
 - **Remote MCP:** https://pametpolitiky.cz/api/mcp
