@@ -11,6 +11,8 @@ tags:
 pretty_name: Paměť politiky — Czech Parliamentary Record & Fact-Checks
 ---
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25758350.svg)](https://doi.org/10.5281/zenodo.25758350)
+
 # Paměť politiky — Open Dataset (2026-12-29)
 
 Independent, non-partisan Czech public record archive linking politicians' statements, parliamentary roll-call votes (psp.cz), bills, promises, and TV/radio fact-checks directly to primary official sources.
@@ -23,6 +25,7 @@ Independent, non-partisan Czech public record archive linking politicians' state
 - **AI Catalog (Well-Known):** https://pametpolitiky.cz/.well-known/ai-catalog.json
 - **MCP Server Card (SEP-2127):** https://pametpolitiky.cz/.well-known/mcp-server-card.json
 - **DCAT-AP-CZ Catalog (NKOD/LKOD):** https://pametpolitiky.cz/lkod/katalog.jsonld
+- **Zenodo DOI (latest):** https://doi.org/10.5281/zenodo.25758350 (`v2026.12.29`: https://doi.org/10.5281/zenodo.25758351)
 - **License:** CC BY 4.0
 
 ## Included files
